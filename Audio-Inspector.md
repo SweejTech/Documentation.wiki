@@ -16,3 +16,17 @@
 ### Improvements
 
 * Changed unit type in the settings menu to seconds for clarity
+
+## Version 1.1.0
+
+### Build Fixes
+
+* Fixed C++20 compiler error
+
+### Bug Fixes
+
+* Fixed bug where column visibility changes in the settings menu didn't live update opened windows
+
+### Improvements
+
+* Added the ability to change column visibility via a context menu (right-click) on the active sounds column header
